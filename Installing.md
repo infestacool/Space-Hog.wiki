@@ -2,13 +2,11 @@
 
 ## Download and first launch
 
-1. Download **Space-Hog-x.y.z.zip** from the [latest release](https://github.com/infestacool/Space-Hog/releases/latest).
-2. Unzip it and drag **Space Hog** into your **Applications** folder.
-3. Open it. Space Hog isn't notarized by Apple, so macOS warns that it "can't check it for malicious software":
-   - Right-click **Space Hog** in Applications → **Open** → **Open**, or
-   - on newer macOS versions, go to **System Settings → Privacy & Security**, scroll down, and click **Open Anyway**.
+1. Download **Space-Hog-x.y.z.dmg** from the [latest release](https://github.com/infestacool/Space-Hog/releases/latest). It's a universal app for Apple Silicon and Intel Macs running macOS 14 or later.
+2. Open the DMG and drag **Space Hog** onto the **Applications** shortcut.
+3. Open Space Hog from Applications. It's signed with a Developer ID and notarized by Apple, so macOS only asks once whether you want to open an app downloaded from the internet. Click **Open**.
 
-   You only need to do this once.
+   Prefer a zip? **Space-Hog-x.y.z.zip** on the same release page holds the same notarized app.
 4. Follow the in-app walkthrough to turn on **[[Full Disk Access]]**.
 
 ## Upgrading from Disk Goblin
@@ -21,7 +19,7 @@ Space Hog 2.0 is the new name for Disk Goblin 1.0. macOS treats it as a differen
 
 ## Updating
 
-Download the new zip and replace the app in Applications. If macOS asks, turn Full Disk Access on again for the new copy.
+Download the new DMG and drag the app onto Applications again, choosing **Replace**. If macOS asks, turn Full Disk Access on again for the new copy.
 
 ## Uninstalling
 

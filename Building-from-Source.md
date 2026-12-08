@@ -5,11 +5,21 @@ You need macOS 14+ and the Xcode Command Line Tools (`xcode-select --install`). 
 ```bash
 git clone https://github.com/infestacool/Space-Hog.git
 cd Space-Hog
-scripts/build-app.sh            # dist/Space Hog.app (universal) + dist/Space-Hog-<version>.zip
+scripts/build-app.sh            # dist/Space Hog.app (universal) + .zip + .dmg
 scripts/build-app.sh --install  # ...and copy it to /Applications
 ```
 
-The script builds arm64 and x86_64 release binaries with SwiftPM, merges them with `lipo`, renders the icon from the app's own code, and signs the bundle ad hoc.
+The script builds arm64 and x86_64 release binaries with SwiftPM, merges them with `lipo`, renders the icon from the app's own code, and signs the bundle. It uses the first **Developer ID Application** identity in your keychain (with the hardened runtime) or falls back to ad-hoc signing. Set `SIGN_IDENTITY=-` to force ad hoc.
+
+### Notarizing (maintainers)
+
+Save notary credentials once (you'll need an app-specific password from account.apple.com):
+
+```bash
+xcrun notarytool store-credentials space-hog --apple-id <apple-id> --team-id <team-id>
+```
+
+Then `scripts/build-app.sh --notarize` notarizes and staples both the app and the DMG. Set `NOTARY_PROFILE` to use a different profile name.
 
 ## Project layout
 

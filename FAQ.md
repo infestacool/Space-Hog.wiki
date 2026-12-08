@@ -13,7 +13,7 @@ macOS is hiding them. Turn on [[Full Disk Access]].
 Those items rebuild themselves, so yes in general. Apps may be slower the first time while they rebuild caches. Check DANGER! items carefully: they can be irreplaceable.
 
 **macOS says the app is damaged or can't be opened.**
-It's not notarized. Right-click the app → **Open**, or use **System Settings → Privacy & Security → Open Anyway**. See [[Installing]].
+Releases from 2.0.0 on are notarized by Apple and should open normally. If you see this, you probably have an older download or a copy you built yourself. Grab the DMG from the [latest release](https://github.com/infestacool/Space-Hog/releases/latest). For a home-built copy, right-click it → **Open**, or use **System Settings → Privacy & Security → Open Anyway**.
 
 **Does it scan external drives?**
 Yes. Click **🔭 Pick…** and choose the drive (under `/Volumes`). A scan stays on the drive you pick and doesn't wander onto other disks.
