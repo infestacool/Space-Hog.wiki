@@ -44,6 +44,7 @@ Click **Search for twin planets** to find identical files over 20 MB, compared b
 - **It's gentle on your Mac.** It reads candidate files side by side in small chunks, drops a file the moment it differs from the others, skips the system file cache, and runs at low priority. Click **Abort search** to stop at any time.
 - **Searching again is fast.** Fingerprints are remembered in `~/Library/Caches/io.github.infestacool.SpaceHog/`, so the next search only reads files that are new or have changed. Deleting that folder is safe.
 - **Clones count once.** APFS clones (copies that share the same storage) aren't read twice or counted as wasted space. The group header notes them, since zapping a clone frees nothing.
+- **Online-only files are skipped.** Files in iCloud Drive, OneDrive, Dropbox or Google Drive that aren't downloaded to this Mac are left out, and Space Hog never triggers a download.
 
 ## ⚡ Zapping
 
