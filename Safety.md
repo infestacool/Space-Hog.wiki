@@ -4,7 +4,7 @@ Space Hog is built so it can't hurt your Mac by accident.
 
 - **Nothing is permanently deleted.** Zapping moves things to the macOS Trash, and Finder's **Put Back** works. The space is only freed when you empty the Trash yourself.
 - **Every zap asks for confirmation** and shows the size, the path, and a verdict on what the item probably is.
-- **It only reads file sizes.** No network access, no uploads, no analytics.
+- **It only reads file sizes.** No uploads and no analytics. The only network request is the update check at launch, which asks GitHub for the latest version number and can be turned off in **Settings**.
 - **It never runs commands.** Suggested cleanup commands are shown for you to copy and run yourself.
 
 ## What it refuses to zap

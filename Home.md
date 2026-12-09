@@ -22,4 +22,4 @@
 | Requires | macOS 14 Sonoma or later |
 | Runs on | Apple Silicon and Intel (universal) |
 | Download | [Latest release](https://github.com/infestacool/Space-Hog/releases/latest) |
-| Network access | None. It only reads file sizes on your Mac. |
+| Network access | One request at launch: it asks GitHub for the latest version number. Nothing about you or your files is sent. You can turn it off in Settings. |

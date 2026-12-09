@@ -2,7 +2,7 @@
 
 macOS hides some folders from apps unless you give them **Full Disk Access**: Mail, Messages, Safari, other apps' containers, Time Machine settings and more. Without it, those folders show up 🔒 locked on the Star Chart, and big space hogs can hide in them.
 
-Space Hog only **reads file sizes**. It never reads what's inside your files (except to compare possible duplicates in Twin Planets, and never online-only cloud files), never sends anything over the network, and only moves things to the Trash when you confirm.
+Space Hog only **reads file sizes**. It never reads what's inside your files (except to compare possible duplicates in Twin Planets, and never online-only cloud files), never sends your files or anything about them over the network, and only moves things to the Trash when you confirm.
 
 ## Turning it on
 

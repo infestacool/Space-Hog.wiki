@@ -76,3 +76,9 @@ They're remembered between launches and apply from the next scan.
 **Deep Space** (dark) is the default. **Sunny** is the light theme: butter-yellow daylight with a slowly turning sunburst. Switch between Deep Space, Sunny and Match System with the button in the top-right corner, **View → Appearance**, or **Settings**.
 
 ![Sunny theme](images/sunny.png)
+
+## Updates
+
+At launch, Space Hog asks GitHub whether a newer version is out. If there is one, a **⬆ x.y.z is here!** badge appears in the top-right corner. Click it to open the release page, or choose **Skip This Version** to stop being reminded about that version. You can check any time from **Space Hog → Check for Updates…**, and you can turn off the launch check in **Settings** (⌘,).
+
+The check sends one request to GitHub for the latest version number. Nothing about you or your files is sent, and Space Hog never downloads or installs anything itself.
