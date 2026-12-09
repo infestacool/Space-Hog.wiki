@@ -41,6 +41,10 @@ Click **▸ Show** to see what's inside each one. Where there's a tidier way to 
 
 Click **Search for twin planets** to find identical files over 20 MB, compared by their actual contents. Space Hog won't let you zap the last copy of a file.
 
+- **It's gentle on your Mac.** It reads candidate files side by side in small chunks, drops a file the moment it differs from the others, skips the system file cache, and runs at low priority. Click **Abort search** to stop at any time.
+- **Searching again is fast.** Fingerprints are remembered in `~/Library/Caches/io.github.infestacool.SpaceHog/`, so the next search only reads files that are new or have changed. Deleting that folder is safe.
+- **Clones count once.** APFS clones (copies that share the same storage) aren't read twice or counted as wasted space. The group header notes them, since zapping a clone frees nothing.
+
 ## ⚡ Zapping
 
 ![Zap dialog](images/zap-dialog.png)
@@ -68,4 +72,6 @@ They're remembered between launches and apply from the next scan.
 
 ## Appearance
 
-Dark is the default. Switch between dark, light and match-system with the button in the top-right corner, **View → Appearance**, or **Settings**.
+**Deep Space** (dark) is the default. **Sunny** is the light theme: butter-yellow daylight with a slowly turning sunburst. Switch between Deep Space, Sunny and Match System with the button in the top-right corner, **View → Appearance**, or **Settings**.
+
+![Sunny theme](images/sunny.png)

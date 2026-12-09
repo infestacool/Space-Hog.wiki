@@ -27,7 +27,7 @@ Then `scripts/build-app.sh --notarize` notarizes and staples both the app and th
 Sources/SpaceHog/     SwiftUI app
   Scanner.swift       fts(3)-based scanner: sizes, big files, duplicate candidates
   Suspects.swift      the Menaces rules
-  Twins.swift         content-hash duplicate finder
+  Twins.swift         duplicate finder (lockstep compare, fingerprint cache, APFS clone check)
   Trash.swift         safety checks + move to Trash, Full Disk Access check
   Treemap.swift       squarified treemap
   Strings.swift       every user-facing word
